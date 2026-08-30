@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Make a Wish ❤️</title>
+
+    <link rel="stylesheet" href="wish.css">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Agamtoh&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/hugh-is-life-personal-use" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/candy-cane-personal-use" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/agamtoh" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+    <!-- =================================
+         BACKGROUND DECORATIONS
+    ================================== -->
+
+    <span class="star star-1">✦</span>
+    <span class="star star-2">✧</span>
+    <span class="star star-3">·</span>
+
+    <span class="glow glow-1"></span>
+    <span class="glow glow-2"></span>
+
+
+    <!-- =================================
+         HIDDEN CSS TRIGGER
+    ================================== -->
+
+    <input
+        type="checkbox"
+        id="wish-trigger"
+    >
+
+
+    <!-- =================================
+         MAIN SCREEN
+    ================================== -->
+
+    <main class="wish-screen">
+
+
+        <div class="wish-content">
+
+
+            <!-- =================================
+                 TITLE
+            ================================== -->
+
+            <h1 class="wish-title">
+                Make a wish...
+            </h1>
+
+
+            <!-- =================================
+                 SUBTITLE
+            ================================== -->
+
+            <p class="wish-subtitle">
+                Click below to blow them out ❤️
+            </p>
+
+
+            <!-- =================================
+                 CAKE AREA
+            ================================== -->
+
+<div class="cake-area">
+
+    <div class="candle candle-left">
+        <span class="candle-body"></span>
+        <span class="flame">🔥</span>
+    </div>
+
+    <div class="candle candle-center">
+        <span class="candle-body"></span>
+        <span class="flame">🔥</span>
+    </div>
+
+    <div class="candle candle-right">
+        <span class="candle-body"></span>
+        <span class="flame">🔥</span>
+    </div>
+
+    <div class="cake">🎂</div>
+
+</div>
+
+            <!-- =================================
+                 MAKE A WISH BUTTON
+            ================================== -->
+
+            <label
+                for="wish-trigger"
+                class="make-wish"
+            >
+                ✨ Make a wish
+            </label>
+
+
+        </div>
+
+
+    </main>
+
+<script>
+
+    const wishTrigger =
+        document.getElementById("wish-trigger");
+
+    wishTrigger.addEventListener("change", function () {
+
+        if (this.checked) {
+
+            setTimeout(function () {
+
+                window.location.href = "final.html";
+
+            }, 3400);
+
+        }
+
+    });
+
+</script>
+
+</body>
+
+</html>

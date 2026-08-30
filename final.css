@@ -1,0 +1,563 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   HTML / BODY
+========================================= */
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+
+body {
+
+    overflow: hidden;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    background:
+        radial-gradient(
+            circle at 50% 42%,
+            #ff315e 0%,
+            #fa174b 38%,
+            #ed0640 70%,
+            #dc0039 100%
+        );
+
+    color: white;
+
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+
+/* =========================================
+   MAIN SCREEN
+========================================= */
+
+.final-screen {
+
+    width: 100%;
+    height: 100dvh;
+
+    min-height: 650px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.final-content {
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+    z-index: 10;
+
+    transform:
+        translateY(-2vh);
+}
+
+
+/* =========================================
+   HAPPY BIRTHDAY
+========================================= */
+
+.birthday-heading {
+
+    font-family: 'Hugh is Life Personal Use', sans-serif !important;
+
+
+    font-size: 65px !important;
+
+    font-weight: 400;
+
+    line-height: 0.88;
+
+    text-align: center;
+
+    color: #fff7e8;
+
+    text-shadow:
+        0 2px 5px
+        rgba(120,0,20,0.15),
+
+        0 0 10px
+        rgba(255,255,255,0.18);
+
+    white-space: nowrap;
+
+    margin-bottom: 55px;
+}
+
+
+/* Second line */
+
+.birthday-heading span {
+
+    display: block;
+
+    margin-top: 5px;
+}
+
+
+/* =========================================
+   WISH MESSAGE
+========================================= */
+
+.wish-message {
+
+    font-size: 12px;
+    font-family: 'Agamtoh', cursive !important;
+    letter-spacing: 1.08px;
+    font-weight: 100 !important;
+
+    color:
+        rgba(255,255,255,0.95);
+
+    text-align: center;
+
+    margin-bottom: 17px;
+}
+
+
+/* =========================================
+   MESSAGE BOX
+========================================= */
+
+.message-box {
+
+    width: 190px;
+
+    height: 28px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.42);
+
+    border-radius: 20px;
+
+    background:
+        rgba(255,255,255,0.08);
+
+    backdrop-filter:
+        blur(8px);
+
+    display: flex;
+
+    align-items: center;
+
+    padding:
+        0 10px;
+
+    color:
+        rgba(255,255,255,0.9);
+
+    box-shadow:
+        0 4px 12px
+        rgba(120,0,20,0.08);
+
+    margin-bottom: 9px;
+}
+
+
+/* Heart */
+
+.message-icon {
+
+    font-size: 10px;
+
+    margin-right: 7px;
+
+    opacity: 0.9;
+}
+
+
+/* Text */
+
+.message-text {
+
+    flex: 1;
+
+    font-size: 7px;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+
+/* Arrow */
+
+.message-arrow {
+
+    font-size: 11px;
+
+    opacity: 0.8;
+}
+
+
+/* =========================================
+   WATCH AGAIN
+========================================= */
+
+.watch-again {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 112px;
+
+    height: 31px;
+
+    padding:
+        0 18px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.38);
+
+    border-radius: 22px;
+
+    background:
+        rgba(255,255,255,0.08);
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 8px;
+
+    font-weight: 400;
+
+    backdrop-filter:
+        blur(8px);
+
+    box-shadow:
+        0 5px 15px
+        rgba(120,0,20,0.1);
+
+    -webkit-tap-highlight-color:
+        transparent;
+
+    transition:
+        transform 0.18s ease,
+        background 0.18s ease;
+}
+
+
+.watch-again:active {
+
+    transform:
+        scale(0.91);
+
+    background:
+        rgba(255,255,255,0.18);
+}
+
+
+/* =========================================
+   PARTICLES
+========================================= */
+
+.particle {
+
+    position: absolute;
+
+    z-index: 2;
+
+    color:
+        rgba(255,255,255,0.55);
+
+    pointer-events: none;
+
+    animation:
+        floating
+        5s
+        ease-in-out
+        infinite;
+}
+
+
+/* =========================================
+   PARTICLE POSITIONS
+========================================= */
+
+.particle-1 {
+
+    top: 14%;
+    left: 15%;
+
+    font-size: 12px;
+}
+
+
+.particle-2 {
+
+    top: 20%;
+    right: 16%;
+
+    font-size: 17px;
+
+    animation-delay: 1s;
+}
+
+
+.particle-3 {
+
+    top: 32%;
+    left: 7%;
+
+    font-size: 10px;
+
+    animation-delay: 2s;
+}
+
+
+.particle-4 {
+
+    top: 39%;
+    right: 8%;
+
+    font-size: 16px;
+
+    animation-delay: 0.7s;
+}
+
+
+.particle-5 {
+
+    top: 56%;
+    left: 11%;
+
+    font-size: 14px;
+
+    animation-delay: 2.5s;
+}
+
+
+.particle-6 {
+
+    bottom: 23%;
+    right: 17%;
+
+    font-size: 11px;
+
+    animation-delay: 1.5s;
+}
+
+
+.particle-7 {
+
+    bottom: 15%;
+    left: 24%;
+
+    font-size: 15px;
+
+    animation-delay: 3s;
+}
+
+
+.particle-8 {
+
+    bottom: 20%;
+    right: 8%;
+
+    font-size: 18px;
+
+    animation-delay: 1.2s;
+}
+
+
+.particle-9 {
+
+    top: 12%;
+    right: 35%;
+
+    font-size: 9px;
+
+    animation-delay: 2.7s;
+}
+
+
+.particle-10 {
+
+    bottom: 31%;
+    left: 7%;
+
+    font-size: 10px;
+
+    animation-delay: 3.5s;
+}
+
+
+/* =========================================
+   PARTICLE ANIMATION
+========================================= */
+
+@keyframes floating {
+
+    0%,
+    100% {
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+        opacity: 0.3;
+    }
+
+    50% {
+
+        transform:
+            translateY(-16px)
+            rotate(12deg);
+
+        opacity: 0.75;
+    }
+}
+
+
+/* =========================================
+   EXTRA SPARKLE EFFECT
+========================================= */
+
+.final-screen::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at 30% 20%,
+            rgba(255,255,255,0.12) 0,
+            transparent 2px
+        ),
+
+        radial-gradient(
+            circle at 70% 28%,
+            rgba(255,255,255,0.1) 0,
+            transparent 2px
+        ),
+
+        radial-gradient(
+            circle at 45% 75%,
+            rgba(255,255,255,0.1) 0,
+            transparent 2px
+        );
+
+    pointer-events: none;
+
+    opacity: 0.8;
+}
+
+
+/* =========================================
+   VIVO Y29
+========================================= */
+
+@media
+    (min-width: 350px)
+    and (max-width: 390px)
+    and (min-height: 700px)
+    and (max-height: 850px) {
+
+
+    .birthday-heading {
+
+        font-size: 62px;
+    }
+
+
+    .wish-message {
+
+        font-size: 8px;
+
+        margin-bottom: 18px;
+    }
+
+
+    .message-box {
+
+        width: 205px;
+
+        height: 30px;
+    }
+
+
+    .message-text {
+
+        font-size: 7px;
+    }
+
+
+    .watch-again {
+
+        min-width: 118px;
+
+        height: 33px;
+
+        font-size: 8px;
+    }
+}
+
+
+/* =========================================
+   SHORT SCREEN
+========================================= */
+
+@media (max-height: 700px) {
+
+    .birthday-heading {
+
+        font-size: 50px;
+    }
+
+
+    .wish-message {
+
+        margin-bottom: 13px;
+    }
+}

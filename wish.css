@@ -1,0 +1,862 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   HTML / BODY
+========================================= */
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    overflow: hidden;
+
+    font-family: "Poppins", sans-serif;
+
+    color: white;
+
+    background:
+        radial-gradient(
+            circle at 50% 42%,
+            #69678f 0%,
+            #57557e 35%,
+            #41415f 68%,
+            #303048 100%
+        );
+
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+
+/* =========================================
+   MAIN SCREEN
+========================================= */
+
+.wish-screen {
+    width: 100%;
+    height: 100dvh;
+
+    min-height: 650px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.wish-content {
+    width: 100%;
+
+    position: relative;
+    z-index: 5;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    transform: translateY(-2vh);
+}
+
+
+/* =========================================
+   HIDDEN CHECKBOX
+========================================= */
+
+#wish-trigger {
+    display: none;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.wish-title {
+    font-family: 'Hugh is Life Personal Use', sans-serif !important;
+
+    font-size: 75px;
+
+    font-weight: 400;
+
+    line-height: 1;
+
+    color: rgba(255,255,255,0.9);
+
+    text-align: center;
+
+    white-space: nowrap;
+
+    margin-bottom: 9px;
+
+    
+}
+
+
+/* =========================================
+   SUBTITLE
+========================================= */
+
+.wish-subtitle {
+    font-size: 15px;
+    font-family: 'Agamtoh', cursive !important;
+
+    font-weight: 400;
+    letter-spacing: 1.12px;
+    color: rgba(255,255,255,0.9);
+
+    text-align: center;
+
+    margin-bottom: 68px;
+}
+
+
+/* =========================================
+   CAKE AREA
+========================================= */
+
+.cake-area {
+    width: 200px;
+    height: 165px;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: flex-end;
+    justify-content: center;
+}
+
+
+/* =========================================
+   CAKE EMOJI
+========================================= */
+
+.cake {
+    position: absolute;
+
+    left: 50%;
+    bottom: 0;
+
+    transform: translateX(-50%);
+
+    z-index: 2;
+
+    /*
+       IMPORTANT:
+       Cake emoji is coming from HTML.
+    */
+
+    font-size: 110px;
+
+    line-height: 1;
+
+    font-family:
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Noto Color Emoji",
+        sans-serif;
+
+    filter:
+        drop-shadow(
+            0 10px 12px
+            rgba(0,0,0,0.22)
+        );
+
+    animation:
+        cakeFloat
+        3.5s
+        ease-in-out
+        infinite;
+}
+
+
+/* =========================================
+   CANDLE
+========================================= */
+
+.candle {
+    position: absolute;
+
+    width: 26px;
+    height: 65px;
+
+    z-index: 8;
+}
+
+
+/* =========================================
+   CANDLE BODY
+========================================= */
+
+.candle-body {
+    position: absolute;
+
+    width: 9px;
+    height: 36px;
+
+    left: 50%;
+    bottom: 0;
+
+    transform: translateX(-50%);
+
+    border-radius: 5px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #dcdcdc 0%,
+            #ffffff 35%,
+            #ffffff 65%,
+            #dddddd 100%
+        );
+
+    box-shadow:
+        0 0 6px
+        rgba(255,255,255,0.55);
+}
+
+
+/* Candle highlight */
+
+.candle-body::after {
+    content: "";
+
+    position: absolute;
+
+    width: 2px;
+    height: 24px;
+
+    left: 2px;
+    top: 4px;
+
+    border-radius: 2px;
+
+    background:
+        rgba(255,255,255,0.85);
+}
+
+
+/* =========================================
+   CANDLE POSITIONS
+========================================= */
+
+.candle-left {
+    left: 42px;
+    bottom: 64px;
+}
+
+
+.candle-center {
+    left: 87px;
+    bottom: 71px;
+}
+
+
+.candle-right {
+    right: 42px;
+    bottom: 64px;
+}
+
+
+/* =========================================
+   FLAME
+========================================= */
+
+.flame {
+    position: absolute;
+
+    left: 50%;
+    top: -4px;
+
+    transform:
+        translateX(-50%);
+
+    z-index: 10;
+
+    font-family:
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Noto Color Emoji",
+        sans-serif;
+
+    font-size: 19px;
+
+    line-height: 1;
+
+    transform-origin:
+        center bottom;
+
+    animation:
+        flameFlicker
+        0.7s
+        ease-in-out
+        infinite alternate;
+}
+
+
+/* =========================================
+   FLAME FLICKER
+========================================= */
+
+@keyframes flameFlicker {
+
+    0% {
+        transform:
+            translateX(-50%)
+            scale(0.9)
+            rotate(-4deg);
+    }
+
+    50% {
+        transform:
+            translateX(-50%)
+            scale(1.05)
+            rotate(2deg);
+    }
+
+    100% {
+        transform:
+            translateX(-50%)
+            scale(1.12)
+            rotate(4deg);
+    }
+}
+
+
+/* =========================================
+   CAKE FLOAT
+========================================= */
+
+@keyframes cakeFloat {
+
+    0%,
+    100% {
+        transform:
+            translateX(-50%)
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateX(-50%)
+            translateY(-4px);
+    }
+}
+
+
+/* =========================================
+   MAKE A WISH BUTTON
+========================================= */
+
+.make-wish {
+    margin-top: 38px;
+
+    padding: 9px 22px;
+
+    border:
+        1px solid
+        rgba(255,255,255,0.35);
+
+    border-radius: 25px;
+
+    background:
+        rgba(255,255,255,0.12);
+
+    color: white;
+
+    font-family: 'Agamtoh', cursive !important;
+
+    font-size: 8px;
+    letter-spacing: 1.3px;
+    font-weight: 400;
+
+    cursor: pointer;
+
+    backdrop-filter: blur(8px);
+
+    box-shadow:
+        0 5px 15px
+        rgba(0,0,0,0.13);
+
+    -webkit-tap-highlight-color:
+        transparent;
+
+    transition:
+        transform 0.18s ease,
+        background 0.18s ease;
+}
+
+
+/* Button press */
+
+.make-wish:active {
+    transform: scale(0.91);
+
+    background:
+        rgba(255,255,255,0.2);
+}
+
+
+/* =========================================
+   LEFT CANDLE BLOW
+========================================= */
+
+#wish-trigger:checked
+~ .wish-screen
+.wish-content
+.candle-left
+.flame {
+
+    animation:
+        blowOut
+        0.55s
+        ease
+        forwards;
+
+    animation-delay:
+        0.3s;
+}
+
+
+/* =========================================
+   CENTER CANDLE BLOW
+========================================= */
+
+#wish-trigger:checked
+~ .wish-screen
+.wish-content
+.candle-center
+.flame {
+
+    animation:
+        blowOut
+        0.55s
+        ease
+        forwards;
+
+    animation-delay:
+        1.25s;
+}
+
+
+/* =========================================
+   RIGHT CANDLE BLOW
+========================================= */
+
+#wish-trigger:checked
+~ .wish-screen
+.wish-content
+.candle-right
+.flame {
+
+    animation:
+        blowOut
+        0.55s
+        ease
+        forwards;
+
+    animation-delay:
+        2.2s;
+}
+
+
+/* =========================================
+   BLOW OUT
+========================================= */
+
+@keyframes blowOut {
+
+    0% {
+        opacity: 1;
+
+        transform:
+            translateX(-50%)
+            translateY(0)
+            scale(1);
+    }
+
+    35% {
+        opacity: 0.8;
+
+        transform:
+            translateX(-40%)
+            translateY(-3px)
+            scale(1.15);
+    }
+
+    70% {
+        opacity: 0.4;
+
+        transform:
+            translateX(-25%)
+            translateY(-8px)
+            scale(0.65);
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translateX(-10%)
+            translateY(-17px)
+            scale(0.1);
+
+        filter: blur(4px);
+    }
+}
+
+
+/* =========================================
+   SMOKE
+========================================= */
+
+#wish-trigger:checked
+~ .wish-screen
+.wish-content
+.candle-left::after,
+
+#wish-trigger:checked
+~ .wish-screen
+.wish-content
+.candle-center::after,
+
+#wish-trigger:checked
+~ .wish-screen
+.wish-content
+.candle-right::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 7px;
+    height: 16px;
+
+    top: -5px;
+    left: 9px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255,255,255,0.25);
+
+    filter: blur(3px);
+
+    opacity: 0;
+
+    animation:
+        smoke
+        1.2s
+        ease-out
+        forwards;
+}
+
+
+/* Smoke timing */
+
+#wish-trigger:checked
+~ .wish-screen
+.wish-content
+.candle-left::after {
+
+    animation-delay:
+        0.85s;
+}
+
+
+#wish-trigger:checked
+~ .wish-screen
+.wish-content
+.candle-center::after {
+
+    animation-delay:
+        1.8s;
+}
+
+
+#wish-trigger:checked
+~ .wish-screen
+.wish-content
+.candle-right::after {
+
+    animation-delay:
+        2.75s;
+}
+
+
+/* =========================================
+   SMOKE ANIMATION
+========================================= */
+
+@keyframes smoke {
+
+    0% {
+        opacity: 0;
+
+        transform:
+            translateY(5px)
+            scale(0.5);
+    }
+
+    25% {
+        opacity: 0.45;
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translateY(-27px)
+            translateX(5px)
+            scale(1.5);
+    }
+}
+
+
+/* =========================================
+   BUTTON AFTER WISH
+========================================= */
+
+#wish-trigger:checked
+~ .wish-screen
+.wish-content
+.make-wish {
+
+    font-size: 0;
+
+    background:
+        rgba(255,255,255,0.18);
+}
+
+
+#wish-trigger:checked
+~ .wish-screen
+.wish-content
+.make-wish::after {
+
+    content:
+        "Wish made ❤️";
+
+    font-size: 8px;
+}
+
+
+/* =========================================
+   BACKGROUND GLOW
+========================================= */
+
+.glow {
+    position: absolute;
+
+    width: 190px;
+    height: 190px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(180,175,255,0.07);
+
+    filter: blur(40px);
+
+    pointer-events: none;
+}
+
+
+.glow-1 {
+    top: 10%;
+    left: 3%;
+}
+
+
+.glow-2 {
+    bottom: 7%;
+    right: 3%;
+}
+
+
+/* =========================================
+   STARS
+========================================= */
+
+.star {
+    position: absolute;
+
+    z-index: 2;
+
+    color:
+        rgba(255,255,255,0.3);
+
+    font-size: 12px;
+
+    pointer-events: none;
+
+    animation:
+        starFloat
+        5s
+        ease-in-out
+        infinite;
+}
+
+
+.star-1 {
+    top: 25%;
+    left: 18%;
+}
+
+
+.star-2 {
+    top: 42%;
+    right: 17%;
+
+    animation-delay:
+        1.5s;
+}
+
+
+.star-3 {
+    bottom: 20%;
+    left: 24%;
+
+    animation-delay:
+        3s;
+}
+
+
+/* =========================================
+   STAR ANIMATION
+========================================= */
+
+@keyframes starFloat {
+
+    0%,
+    100% {
+        transform:
+            translateY(0);
+
+        opacity: 0.2;
+    }
+
+    50% {
+        transform:
+            translateY(-10px);
+
+        opacity: 0.55;
+    }
+}
+
+
+/* =========================================
+   VIVO Y29
+========================================= */
+
+@media
+    (min-width: 350px)
+    and (max-width: 390px)
+    and (min-height: 700px)
+    and (max-height: 850px) {
+
+    .wish-title {
+        font-size: 37px;
+    }
+
+    .wish-subtitle {
+        font-size: 8px;
+
+        margin-bottom: 70px;
+    }
+
+    .cake-area {
+        transform:
+            scale(1.08);
+    }
+
+    .make-wish {
+        margin-top: 40px;
+
+        padding:
+            10px 23px;
+    }
+}
+
+
+/* =========================================
+   SHORT PHONE
+========================================= */
+
+@media (max-height: 700px) {
+
+    .wish-title {
+        font-size: 30px;
+    }
+
+    .wish-subtitle {
+        margin-bottom: 48px;
+    }
+
+    .cake-area {
+        transform:
+            scale(0.9);
+    }
+
+    .make-wish {
+        margin-top: 28px;
+    }
+}   .wish-title {
+    font-family: 'Hugh is Life Personal Use', sans-serif !important;
+    font-size: 50px !important;
+    font-weight: 400 !important;
+    line-height: 1 !important;
+    color: #fff3d0;
+    text-align: center;
+    white-space: nowrap;
+    margin-bottom: 9px;
+}
+
+a.wish-button {
+    text-decoration: none !important;
+    -webkit-text-decoration: none !important;
+}
+
+a.wish-button:hover,
+a.wish-button:focus,
+a.wish-button:active,
+a.wish-button:visited {
+    text-decoration: none !important;
+}
+
+.wish-button {
+    text-decoration: none !important;
+    -webkit-text-decoration: none !important;
+    color: #8b4b4b !important;
+    font-family: "Poppins", sans-serif !important;
+    font-style: normal !important;
+}
+
+.wish-button:hover,
+.wish-button:focus,
+.wish-button:active,
+.wish-button:visited {
+    text-decoration: none !important;
+}
